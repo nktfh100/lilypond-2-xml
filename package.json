@@ -83,7 +83,7 @@
   "dependencies": {
     "@sightread/lilypond-eventdocument": "0.1.1",
     "@sightread/lilypond-wasm": "0.2.0",
-    "xmlbuilder2": "4.0.3"
+    "xmlbuilder2": "5.1.4"
   },
   "devDependencies": {
     "@eslint/js": "9.39.5",
